@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bat Cave — Download</title>
-  <meta name="description" content="Bat Cave is a personal planner that lives on top of your markdown vault. Journal, track projects, and chat with Alfred, who knows your notes. Download for Windows or Linux.">
+  <meta name="description" content="Bat Cave is a personal planner that lives on top of your markdown vault. Journal, track projects, and chat with Alfred, who knows your notes. Download for Windows.">
   <meta property="og:title" content="Bat Cave — your planner, on your own notes">
-  <meta property="og:description" content="Journal, track projects, and chat with Alfred, who knows your notes. Free download for Windows and Linux.">
+  <meta property="og:description" content="Journal, track projects, and chat with Alfred, who knows your notes. Free download for Windows.">
   <meta property="og:image" content="https://sensayousef.github.io/batcave-releases/icon.png">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="icon.png">
@@ -145,22 +145,16 @@
     </ul>
 
     <section class="downloads" aria-label="Download Bat Cave">
-      <a class="download" id="download-windows" data-os="windows"
+      <a class="download primary" id="download-windows"
          href="https://github.com/sensayousef/batcave-releases/releases/latest">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 5.1 10.4 4v7.2H3V5.1Zm0 13.8 7.4 1.1v-7.1H3v6Zm8.2 1.2L21 21.5V12.9h-9.8v7.2Zm0-16.2v7.3H21V2.5l-9.8 1.4Z"/></svg>
         <span><strong>Download for Windows</strong><small>Windows 10 and 11 · 64-bit installer</small></span>
-      </a>
-      <a class="download" id="download-linux" data-os="linux"
-         href="https://github.com/sensayousef/batcave-releases/releases/latest">
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2c-2.3 0-3.6 1.9-3.6 4.6 0 1.4.3 2.3-.6 3.7-1 1.6-2.9 3.9-2.9 6.4 0 .7.2 1.3.5 1.8-.9.3-1.6.8-1.6 1.6 0 1.2 1.6 1.6 3.4 1.8 1.2.1 2-.6 2.6-.9.6.1 1.5.2 2.2.2s1.6-.1 2.2-.2c.6.3 1.4 1 2.6.9 1.8-.2 3.4-.6 3.4-1.8 0-.8-.7-1.3-1.6-1.6.3-.5.5-1.1.5-1.8 0-2.5-1.9-4.8-2.9-6.4-.9-1.4-.6-2.3-.6-3.7C15.6 3.9 14.3 2 12 2Zm-1.6 4.1c.4 0 .7.5.7 1.1 0 .3-.1.5-.2.7l-.8.3c-.2-.2-.3-.6-.3-1 0-.6.3-1.1.6-1.1Zm3.2 0c.4 0 .7.5.7 1.1 0 .4-.1.7-.3 1l-.8-.3c-.1-.2-.2-.4-.2-.7 0-.6.3-1.1.6-1.1ZM12 8.6c.9 0 2 .6 2 1 0 .3-1 1.1-2 1.1s-2-.8-2-1.1c0-.4 1.1-1 2-1Z"/></svg>
-        <span><strong>Download for Linux</strong><small>AppImage · 64-bit, any distro</small></span>
       </a>
     </section>
     <p class="version" id="version" aria-live="polite">Free download.</p>
 
     <div class="notes">
       <p class="note"><b>First install on Windows:</b> Windows may show “Windows protected your PC” because the installer isn’t code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>. You’ll only see this once.</p>
-      <p class="note"><b>On Linux:</b> make the AppImage executable (right-click → Properties → “Allow executing”, or <code>chmod +x</code>), then open it.</p>
       <p class="note"><b>Using a Mac?</b> A macOS version is on the way.</p>
     </div>
 
@@ -169,19 +163,10 @@
 
   <script>
     // The update feed (latest.json) is the single source of truth for the
-    // current version and its installer URLs; the links above fall back to the
+    // current version and its installer URL; the link above falls back to the
     // GitHub release page if it cannot be read.
     (function () {
-      var buttons = {
-        windows: document.getElementById("download-windows"),
-        linux: document.getElementById("download-linux")
-      };
-      var feedKeys = { windows: "windows-x86_64", linux: "linux-x86_64" };
-
-      var platform = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || "").toLowerCase();
-      var visitorOs = platform.indexOf("linux") !== -1 && platform.indexOf("android") === -1 ? "linux" : "windows";
-      buttons[visitorOs].classList.add("primary");
-      if (visitorOs === "linux") buttons.linux.parentNode.insertBefore(buttons.linux, buttons.windows);
+      var button = document.getElementById("download-windows");
 
       fetch("latest.json", { cache: "no-store" })
         .then(function (response) {
@@ -189,10 +174,8 @@
           return response.json();
         })
         .then(function (feed) {
-          Object.keys(buttons).forEach(function (os) {
-            var entry = feed.platforms && feed.platforms[feedKeys[os]];
-            if (entry && entry.url) buttons[os].href = entry.url;
-          });
+          var entry = feed.platforms && feed.platforms["windows-x86_64"];
+          if (entry && entry.url) button.href = entry.url;
           if (feed.version) {
             document.getElementById("version").textContent = "Version " + feed.version + " · Free download.";
           }
