@@ -1,23 +1,15 @@
 {
-  "version": "0.2.2",
-  "notes": "Easiest way to download: **https://sensayousef.github.io/batcave-releases/**\n\n## Download\n\n- **Windows:** click **Bat Cave for Windows (installer)** below, then run the downloaded file.\n- **Linux:** click **Bat Cave for Linux (AppImage)** below.\n\nYou only need one of the two files below. \"Source code\" is added automatically by GitHub; it holds only this page's README, not the app.\n\nBat Cave updates itself: when a new version comes out, the app offers to install it.\n\n**First install on Windows:** the installer is not code-signed yet, so Windows may show \"Windows protected your PC\" once. Click **More info**, then **Run anyway**.\n\n*A macOS version is coming later.*",
-  "pub_date": "2026-10-03T00:41:09.181Z",
+  "version": "0.3.0",
+  "notes": "Easiest way to download: **https://sensayousef.github.io/batcave-releases/**\n\n## What's new in 0.3.0\n\n- **A new look:** redesigned screens, themes and animated backgrounds, text size, and one tab style everywhere.\n- **More AI choices:** Claude, ChatGPT/Codex, Gemini, Groq, OpenRouter and local models, with a health check for each. API keys stay in Windows' credential store.\n- **Daily planning:** a view of all tasks, editing of task dates and times, archive for projects, notes and documents, and body measurements.\n- **Alfred can show you around (optional, off by default):** Alfred can open pages and point at things.\n- **Safer files:** unreadable or damaged files are never overwritten, and private documents stay hidden until you open them.\n- **Voice calls with Alfred (beta, off by default):** voice is **not fully working yet**. Alfred may mishear you, answer slowly or miss a command. Voice needs your own Groq key; typing to Alfred works as usual.\n\n## Download\n\nClick **Bat Cave for Windows (installer)** below, then run the downloaded file. Windows only for now.\n\n\"Source code\" is added automatically by GitHub; it holds only this page's README, not the app.\n\nBat Cave updates itself: when a new version comes out, the app offers to install it.\n\n**First install on Windows:** the installer is not code-signed yet, so Windows may show \"Windows protected your PC\" once. Click **More info**, then **Run anyway**.",
+  "pub_date": "2026-12-29T01:17:37.857Z",
   "platforms": {
-    "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaDhhZm1sYm1DQ09BMnFoK0VnckhjTFNrS0Q0Ny9EbzRXbll2U01ud3J1aVFrNEFiUkI1NkRYODZqL1FTbm5LeXpKWXZaQjhpdDJjUmFjWmc3WlhYU1B5MnF5TmpQQ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTg3ODczCWZpbGU6QmF0IENhdmVfMC4yLjJfYW1kNjQuQXBwSW1hZ2UKbnl4dUdybVFLM0Y4Uk5WT0lmWWtZZE9yNHJDbjVVdkl5NHZSMVFlYnZoR3R0YWZFVzBlczhIMlZpUURySWYzRUlJdVJKY1pONGhsb25MdEJ4ZTlqRGc9PQo=",
-      "url": "https://github.com/sensayousef/batcave-releases/releases/download/v0.2.2/Bat.Cave_0.2.2_amd64.AppImage"
-    },
-    "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaDhhZm1sYm1DQ09BMnFoK0VnckhjTFNrS0Q0Ny9EbzRXbll2U01ud3J1aVFrNEFiUkI1NkRYODZqL1FTbm5LeXpKWXZaQjhpdDJjUmFjWmc3WlhYU1B5MnF5TmpQQ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTg3ODczCWZpbGU6QmF0IENhdmVfMC4yLjJfYW1kNjQuQXBwSW1hZ2UKbnl4dUdybVFLM0Y4Uk5WT0lmWWtZZE9yNHJDbjVVdkl5NHZSMVFlYnZoR3R0YWZFVzBlczhIMlZpUURySWYzRUlJdVJKY1pONGhsb25MdEJ4ZTlqRGc9PQo=",
-      "url": "https://github.com/sensayousef/batcave-releases/releases/download/v0.2.2/Bat.Cave_0.2.2_amd64.AppImage"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaDhhZm1sYm1DQ09lQjlmWStjM3pncTZZV2pLOHcrN2FEb3VKQlh4dXFlbU9HZmt5b0ZQK0pjdjUwNE1GQmN5NzY2NEZHK1ZybjhqVnRTMmdDb2VyTWJiUXh3Mm1TdVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTg4MDY2CWZpbGU6QmF0IENhdmVfMC4yLjJfeDY0LXNldHVwLmV4ZQpKQ2ZOcEYrMHRtZktaQ2t0azBoK1kxaWYrZllRUFg4WmJLUXU4My9qd2krb0NmUlc5cTZMNkpVek1CeXJWSHY4RlhTMGJTd0dOakQ0VWpMalp4a09DZz09Cg==",
-      "url": "https://github.com/sensayousef/batcave-releases/releases/download/v0.2.2/Bat.Cave_0.2.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaDhhZm1sYm1DQ0NYQm9WNU1MRW9wRFZRM1M2TGtaSHVqbDNEWG1XOXZ6WVNQQ0tXS0VsblJXR2x0ZTdGRXRJZ2Z2eFp3Qk5wVkVMN2tZR0UzUFk0aExRL0xFeDNxS1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA3MDUyCWZpbGU6QmF0IENhdmVfMC4zLjBfeDY0LXNldHVwLmV4ZQpUMmloUE5WOVRPWkVuQ2RMRyswdlJpMkVib2ZnbUViRVp0R1VQMkFKYTZuR3lrOGZ2SFpxUHlFL2Npb2ZPTW5YQnFVaGNNck93T0twTmZvZm9MdnFEdz09Cg==",
+      "url": "https://github.com/sensayousef/batcave-releases/releases/download/v0.3.0/Bat.Cave_0.3.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaDhhZm1sYm1DQ09lQjlmWStjM3pncTZZV2pLOHcrN2FEb3VKQlh4dXFlbU9HZmt5b0ZQK0pjdjUwNE1GQmN5NzY2NEZHK1ZybjhqVnRTMmdDb2VyTWJiUXh3Mm1TdVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTg4MDY2CWZpbGU6QmF0IENhdmVfMC4yLjJfeDY0LXNldHVwLmV4ZQpKQ2ZOcEYrMHRtZktaQ2t0azBoK1kxaWYrZllRUFg4WmJLUXU4My9qd2krb0NmUlc5cTZMNkpVek1CeXJWSHY4RlhTMGJTd0dOakQ0VWpMalp4a09DZz09Cg==",
-      "url": "https://github.com/sensayousef/batcave-releases/releases/download/v0.2.2/Bat.Cave_0.2.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaDhhZm1sYm1DQ0NYQm9WNU1MRW9wRFZRM1M2TGtaSHVqbDNEWG1XOXZ6WVNQQ0tXS0VsblJXR2x0ZTdGRXRJZ2Z2eFp3Qk5wVkVMN2tZR0UzUFk0aExRL0xFeDNxS1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA3MDUyCWZpbGU6QmF0IENhdmVfMC4zLjBfeDY0LXNldHVwLmV4ZQpUMmloUE5WOVRPWkVuQ2RMRyswdlJpMkVib2ZnbUViRVp0R1VQMkFKYTZuR3lrOGZ2SFpxUHlFL2Npb2ZPTW5YQnFVaGNNck93T0twTmZvZm9MdnFEdz09Cg==",
+      "url": "https://github.com/sensayousef/batcave-releases/releases/download/v0.3.0/Bat.Cave_0.3.0_x64-setup.exe"
     }
   }
 }
